@@ -16,5 +16,10 @@
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-macos.dmg",
     "sha256": "f2fadfb3431a6abdec2ec3616e16728ced13673f42000a33347602d15af1cd68",
     "versionCode": 24
+  },
+  "windows": {
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-windows.zip",
+    "sha256": "2c3bb7dc8f196eed325fdb38f2c3e1065410d670055898359b0a06cc5b5641ef",
+    "versionCode": 24
   }
 }
