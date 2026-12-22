@@ -1,10 +1,10 @@
 {
-  "version": "0.2.6",
-  "versionCode": 17,
-  "notes": "Parapar v0.2.6: serialize cancel/complete vs upload handler, close hash handle before rename, 15s Windows lock retry",
+  "version": "0.2.7",
+  "versionCode": 18,
+  "notes": "Parapar v0.2.7: deep audit fixes, new boat icon, macOS update replace, hide Scan QR on desktop",
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-android-arm64.apk",
-    "sha256": "2019aa1d2633d1bc201eaf7d434e1b3c340358e22e4b93a04263a217e26ad844"
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.7/parapar-v0.2.7-android-arm64.apk",
+    "sha256": "9c5969ea9ea148a702078e1b97fedd045b649f92f98c61b47d267c9bb9ce1724"
   },
   "macos": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-macos.dmg",
