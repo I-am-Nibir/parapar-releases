@@ -1,13 +1,13 @@
 {
-  "version": "0.2.5",
-  "versionCode": 16,
-  "notes": "Update build.yml",
+  "version": "0.2.6",
+  "versionCode": 17,
+  "notes": "Parapar v0.2.6: serialize cancel/complete vs upload handler, close hash handle before rename, 15s Windows lock retry",
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.5/parapar-v0.2.5-android-arm64.apk",
-    "sha256": "094073d468c20f3a6efb0228ae8eb634b4308968719081b1a2c30994b88dc3c7"
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-android-arm64.apk",
+    "sha256": "2019aa1d2633d1bc201eaf7d434e1b3c340358e22e4b93a04263a217e26ad844"
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.5/parapar-v0.2.5-macos.dmg",
-    "sha256": "9b66a1ce50b41f442b308f04b73c8d18aa994ed5b6002068fdd3e67cf458c1d5"
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-macos.dmg",
+    "sha256": "c5f8ef18694e6a82464d3bb7465208a76b78ba3d5e4fc97cba5f2630154c83c7"
   }
 }
