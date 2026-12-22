@@ -1,13 +1,18 @@
 {
-  "version": "0.2.8",
-  "versionCode": 19,
-  "notes": "Parapar v0.2.8: pill progress text no blink, universal APK ABIs",
+  "version": "0.3.3",
+  "versionCode": 23,
+  "notes": "Cancel during a stalled transfer now stops promptly instead of waiting for the stuck write/flush; partial is still kept for resume",
+  "changes": [
+    "Cancel during a stalled transfer now stops promptly instead of waiting for the stuck write/flush; partial is still kept for resume"
+  ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.8/parapar-v0.2.8-android-arm64.apk",
-    "sha256": "509d50f0cd533ba953ce9a95143aa20fb3de0f8ccad2c26d365b3e128477d44f"
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.3/parapar-v0.3.3-android-universal.apk",
+    "sha256": "7f39ecd7198f0771a8e6af39dde3806c84ab40d3705446a6faa73659093380e6",
+    "versionCode": 23
   },
   "macos": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-macos.dmg",
-    "sha256": "c5f8ef18694e6a82464d3bb7465208a76b78ba3d5e4fc97cba5f2630154c83c7"
+    "sha256": "c5f8ef18694e6a82464d3bb7465208a76b78ba3d5e4fc97cba5f2630154c83c7",
+    "versionCode": 19
   }
 }
