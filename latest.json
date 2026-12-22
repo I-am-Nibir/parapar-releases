@@ -1,0 +1,13 @@
+{
+  "version": "0.2.1",
+  "versionCode": 12,
+  "notes": "Parapar v0.2.1: in-app update system via public parapar-releases (check, download, sha256 verify, install)",
+  "android": {
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.1/parapar-v0.2.1-android-arm64.apk",
+    "sha256": "b48bbc0dba6acae2c4c75f05397ac5aa35da0bb2e554a12cff7086903f338a6a"
+  },
+  "macos": {
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.1/parapar-v0.2.1-macos.dmg",
+    "sha256": "3f8b8476acb707bc269b8d358c12d11edb37be4473366da4e4ee04b7cb6d4006"
+  }
+}
