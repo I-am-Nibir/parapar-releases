@@ -1,10 +1,10 @@
 {
-  "version": "0.2.7",
-  "versionCode": 18,
-  "notes": "Parapar v0.2.7: deep audit fixes, new boat icon, macOS update replace, hide Scan QR on desktop",
+  "version": "0.2.8",
+  "versionCode": 19,
+  "notes": "Parapar v0.2.8: pill progress text no blink, universal APK ABIs",
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.7/parapar-v0.2.7-android-arm64.apk",
-    "sha256": "9c5969ea9ea148a702078e1b97fedd045b649f92f98c61b47d267c9bb9ce1724"
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.8/parapar-v0.2.8-android-arm64.apk",
+    "sha256": "509d50f0cd533ba953ce9a95143aa20fb3de0f8ccad2c26d365b3e128477d44f"
   },
   "macos": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.2.6/parapar-v0.2.6-macos.dmg",
