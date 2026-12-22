@@ -9,7 +9,7 @@
   ],
   "android": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-android-universal.apk",
-    "sha256": "df4c1e158966961bf928650ab85b39da4428f2d397fbfb08b0dc6389d011f85c",
+    "sha256": "c9a543d28fefbb91506d058478cb77cbec43af9021e6db664c963987ad8a40e8",
     "versionCode": 24
   },
   "macos": {
@@ -19,7 +19,7 @@
   },
   "windows": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-windows.zip",
-    "sha256": "2c3bb7dc8f196eed325fdb38f2c3e1065410d670055898359b0a06cc5b5641ef",
+    "sha256": "f0a7f6c6da5eb1997d40ab9c36b398f5d6cdb56caec3b8b98447e5a65dc5d4ab",
     "versionCode": 24
   }
 }
