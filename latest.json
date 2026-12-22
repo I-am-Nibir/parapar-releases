@@ -1,24 +1,24 @@
 {
-  "version": "0.3.8",
-  "versionCode": 3028,
-  "notes": "File picker fix for Samsung: storage permission is requested before picking and a fallback picker opens if the system one fails",
+  "version": "0.3.9",
+  "versionCode": 3029,
+  "notes": "Windows now has a proper installer (Parapar-Setup.exe): double-click, Next, Install \u2014 Start menu entry, optional desktop shortcut and uninstaller, no more unzip",
   "changes": [
-    "File picker fix for Samsung: storage permission is requested before picking and a fallback picker opens if the system one fails",
-    "Wi-Fi Direct: Send files now opens the picker even before a device is selected; picked files wait in a ready card until you select the phone and tap Send"
+    "Windows now has a proper installer (Parapar-Setup.exe): double-click, Next, Install \u2014 Start menu entry, optional desktop shortcut and uninstaller, no more unzip",
+    "In-app Windows update downloads and opens the installer; the portable zip is still published too"
   ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.8/parapar-v0.3.8-android-universal.apk",
-    "sha256": "d2f30243ae1d12ea2ac2a4a65c4987fd75b3b81105bb109178a5453cde65aec4",
-    "versionCode": 3028
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/parapar-v0.3.9-android-universal.apk",
+    "sha256": "e42d60cde3c04e821b5859799fa4eaf012d75f839ec23d284688a3f0def12849",
+    "versionCode": 3029
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.8/parapar-v0.3.8-macos.dmg",
-    "sha256": "b462167714390f8453175b16ae772ac9f570b6911ba6782a959f021587034d1d",
-    "versionCode": 3028
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/parapar-v0.3.9-macos.dmg",
+    "sha256": "839aa25d2ce38235663d3b0f5a34a75a13325012f8f330e2546a5f1b501af67e",
+    "versionCode": 3029
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.8/parapar-v0.3.8-windows.zip",
-    "sha256": "791d956f405e7e750b213b93a18c80966f943b429b46358cb496e4ab8b7b7c11",
-    "versionCode": 3028
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/Parapar-Setup-v0.3.9.exe",
+    "sha256": "35cfe21e19cc402c3e2405ecb65dc6d02271203fbcf14920c963785419cdda35",
+    "versionCode": 3029
   }
 }
