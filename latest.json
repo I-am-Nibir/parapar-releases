@@ -1,25 +1,27 @@
 {
-  "version": "0.4.0",
-  "versionCode": 3030,
-  "notes": "Background transfer: minimizing the app or turning the screen off no longer stops a transfer \u2014 Android runs a foreground service with a progress notification (wake + Wi-Fi locks), Mac/Windows keep the machine awake during transfers",
+  "version": "0.4.1",
+  "versionCode": 3031,
+  "notes": "Full UI refresh matching the new mockups: light blue-white background, white rounded cards with soft shadows, blue accent, big Home/History/Settings titles, white-ring Pluto avatar with overlapping status pill, pill bottom navigation",
   "changes": [
-    "Background transfer: minimizing the app or turning the screen off no longer stops a transfer \u2014 Android runs a foreground service with a progress notification (wake + Wi-Fi locks), Mac/Windows keep the machine awake during transfers",
-    "Encryption: transfers between updated devices now go over TLS with certificate fingerprint pinning (fingerprint exchanged in QR pairing/discovery and pinned for trusted devices; a changed fingerprint is refused, never silently accepted)",
-    "Old-version peers still work over plain HTTP for compatibility, with a clear unencrypted warning; updated devices refuse plain-HTTP downgrade from other updated devices"
+    "Full UI refresh matching the new mockups: light blue-white background, white rounded cards with soft shadows, blue accent, big Home/History/Settings titles, white-ring Pluto avatar with overlapping status pill, pill bottom navigation",
+    "Pluto focus view: tapping Pluto now blurs and dims the page behind him (3D-Touch style) so only the avatar, status pill and extended info card stay sharp; tap outside to close",
+    "New only-boat squircle app icon (Messenger-style rounded square) on Android, Mac and Windows; Android adaptive icon with safe-zone foreground so launcher masks crop cleanly",
+    "Organized notifications: no system notification while the app is in front (pill only), one fixed notification per kind instead of stacking, separate Incoming / Transfers / Updates channels, incoming-request spam cooldown with stale-notification cleanup, coalesced completion summaries, notification permission asked only once",
+    "Settings: choose Pluto's avatar \u2014 Philosopher, Cat (both animated), Boat majhi or Winter muffler (gentle motion); choice is remembered"
   ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/parapar-v0.4.0-android-universal.apk",
-    "sha256": "39e2d86fe4da03ea87748d4ab2c0d0923f29dd3510787ba3a72b26a27b8a404b",
-    "versionCode": 3030
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/parapar-v0.4.1-android-universal.apk",
+    "sha256": "2e0add3257ae6f1fa6f13390537f591db92f6a16cde1c594f82bbcd62fdd438d",
+    "versionCode": 3031
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/parapar-v0.4.0-macos.dmg",
-    "sha256": "7bce3d2ad965fb7b16b016a171358f383bd3bc8b4c2010a15e1837fac51d7e7e",
-    "versionCode": 3030
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/parapar-v0.4.1-macos.dmg",
+    "sha256": "277e9e010ad986217f37b84b5304addd61b61fcec01acc1c73b6e13bd646cf08",
+    "versionCode": 3031
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/Parapar-Setup-v0.4.0.exe",
-    "sha256": "fa46274c9e02ec06e74de1004285d20378bb0da2062f322cb225373f8660db94",
-    "versionCode": 3030
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/Parapar-Setup-v0.4.1.exe",
+    "sha256": "da28de6b6111d64e6043a792eac0caae40cad524d235af12b34201482bfdd71f",
+    "versionCode": 3031
   }
 }
