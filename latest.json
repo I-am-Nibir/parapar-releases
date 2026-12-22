@@ -1,24 +1,25 @@
 {
-  "version": "0.3.9",
-  "versionCode": 3029,
-  "notes": "Windows now has a proper installer (Parapar-Setup.exe): double-click, Next, Install \u2014 Start menu entry, optional desktop shortcut and uninstaller, no more unzip",
+  "version": "0.4.0",
+  "versionCode": 3030,
+  "notes": "Background transfer: minimizing the app or turning the screen off no longer stops a transfer \u2014 Android runs a foreground service with a progress notification (wake + Wi-Fi locks), Mac/Windows keep the machine awake during transfers",
   "changes": [
-    "Windows now has a proper installer (Parapar-Setup.exe): double-click, Next, Install \u2014 Start menu entry, optional desktop shortcut and uninstaller, no more unzip",
-    "In-app Windows update downloads and opens the installer; the portable zip is still published too"
+    "Background transfer: minimizing the app or turning the screen off no longer stops a transfer \u2014 Android runs a foreground service with a progress notification (wake + Wi-Fi locks), Mac/Windows keep the machine awake during transfers",
+    "Encryption: transfers between updated devices now go over TLS with certificate fingerprint pinning (fingerprint exchanged in QR pairing/discovery and pinned for trusted devices; a changed fingerprint is refused, never silently accepted)",
+    "Old-version peers still work over plain HTTP for compatibility, with a clear unencrypted warning; updated devices refuse plain-HTTP downgrade from other updated devices"
   ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/parapar-v0.3.9-android-universal.apk",
-    "sha256": "e42d60cde3c04e821b5859799fa4eaf012d75f839ec23d284688a3f0def12849",
-    "versionCode": 3029
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/parapar-v0.4.0-android-universal.apk",
+    "sha256": "39e2d86fe4da03ea87748d4ab2c0d0923f29dd3510787ba3a72b26a27b8a404b",
+    "versionCode": 3030
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/parapar-v0.3.9-macos.dmg",
-    "sha256": "839aa25d2ce38235663d3b0f5a34a75a13325012f8f330e2546a5f1b501af67e",
-    "versionCode": 3029
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/parapar-v0.4.0-macos.dmg",
+    "sha256": "7bce3d2ad965fb7b16b016a171358f383bd3bc8b4c2010a15e1837fac51d7e7e",
+    "versionCode": 3030
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.9/Parapar-Setup-v0.3.9.exe",
-    "sha256": "35cfe21e19cc402c3e2405ecb65dc6d02271203fbcf14920c963785419cdda35",
-    "versionCode": 3029
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.0/Parapar-Setup-v0.4.0.exe",
+    "sha256": "fa46274c9e02ec06e74de1004285d20378bb0da2062f322cb225373f8660db94",
+    "versionCode": 3030
   }
 }
