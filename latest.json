@@ -1,23 +1,23 @@
 {
-  "version": "0.3.6",
-  "versionCode": 3026,
-  "notes": "Android startup fix: app opens even if a background service fails to start",
+  "version": "0.3.7",
+  "versionCode": 3027,
+  "notes": "Update check fix: per-platform version comparison stays correct after the versionCode increase",
   "changes": [
-    "Android startup fix: app opens even if a background service fails to start"
+    "Update check fix: per-platform version comparison stays correct after the versionCode increase"
   ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-android-universal.apk",
-    "sha256": "c9a543d28fefbb91506d058478cb77cbec43af9021e6db664c963987ad8a40e8",
-    "versionCode": 24
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.7/parapar-v0.3.7-android-universal.apk",
+    "sha256": "2a074a8be91f0f93c946f3509d2c70f34f1977cf97998242c6be234cb4d8adfd",
+    "versionCode": 3027
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.6/parapar-v0.3.6-macos.dmg",
-    "sha256": "762ca1c5b638d89fbc0f68ce9aabd91959572f8f23b7b9ba0a01aad162541b7b",
-    "versionCode": 3026
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.7/parapar-v0.3.7-macos.dmg",
+    "sha256": "b464862c128570e5c896eb184fcb9dafceed164b0a9c6e5883e6479be3b058dd",
+    "versionCode": 3027
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.6/parapar-v0.3.6-windows.zip",
-    "sha256": "616e1948f1f60a07e4a119fa1eb7e9470ee1ffded3788d2fc1fd6884293b7a06",
-    "versionCode": 3026
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.7/parapar-v0.3.7-windows.zip",
+    "sha256": "8ddf373aa58f182dca831130dc1417dba23be056b215f4667862c57c88560f34",
+    "versionCode": 3027
   }
 }
