@@ -1,11 +1,9 @@
 {
-  "version": "0.3.4",
-  "versionCode": 24,
-  "notes": "Security: Windows notification can no longer be hijacked by a hostile device name",
+  "version": "0.3.5",
+  "versionCode": 3025,
+  "notes": "Android update fix: universal APK now installs over older split-APK installs (no more \"package appears to be invalid\")",
   "changes": [
-    "Security: Windows notification can no longer be hijacked by a hostile device name",
-    "Mac update can now replace the app in Applications (sandbox off for direct DMG distribution)",
-    "Windows toast registers its app ID so notifications actually show"
+    "Android update fix: universal APK now installs over older split-APK installs (no more \"package appears to be invalid\")"
   ],
   "android": {
     "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-android-universal.apk",
@@ -18,8 +16,8 @@
     "versionCode": 24
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.4/parapar-v0.3.4-windows.zip",
-    "sha256": "f0a7f6c6da5eb1997d40ab9c36b398f5d6cdb56caec3b8b98447e5a65dc5d4ab",
-    "versionCode": 24
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.3.5/parapar-v0.3.5-windows.zip",
+    "sha256": "a8bca500d26cdbd7bd4b732a79849ca07f52cf9e2233c05a0d93c9f30b40ee34",
+    "versionCode": 3025
   }
 }
