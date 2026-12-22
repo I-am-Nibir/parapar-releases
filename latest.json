@@ -1,27 +1,27 @@
 {
-  "version": "0.4.1",
-  "versionCode": 3031,
-  "notes": "Full UI refresh matching the new mockups: light blue-white background, white rounded cards with soft shadows, blue accent, big Home/History/Settings titles, white-ring Pluto avatar with overlapping status pill, pill bottom navigation",
+  "version": "0.4.2",
+  "versionCode": 3032,
+  "notes": "Full UI redo matching the reference design 100%: Home has side-by-side Show QR / Scan QR tiles, a colored media sorting grid (Files blue, Photos green, Folder purple, Videos orange) and a nearby-devices card with colored device avatars",
   "changes": [
-    "Full UI refresh matching the new mockups: light blue-white background, white rounded cards with soft shadows, blue accent, big Home/History/Settings titles, white-ring Pluto avatar with overlapping status pill, pill bottom navigation",
-    "Pluto focus view: tapping Pluto now blurs and dims the page behind him (3D-Touch style) so only the avatar, status pill and extended info card stay sharp; tap outside to close",
-    "New only-boat squircle app icon (Messenger-style rounded square) on Android, Mac and Windows; Android adaptive icon with safe-zone foreground so launcher masks crop cleanly",
-    "Organized notifications: no system notification while the app is in front (pill only), one fixed notification per kind instead of stacking, separate Incoming / Transfers / Updates channels, incoming-request spam cooldown with stale-notification cleanup, coalesced completion summaries, notification permission asked only once",
-    "Settings: choose Pluto's avatar \u2014 Philosopher, Cat (both animated), Boat majhi or Winter muffler (gentle motion); choice is remembered"
+    "Full UI redo matching the reference design 100%: Home has side-by-side Show QR / Scan QR tiles, a colored media sorting grid (Files blue, Photos green, Folder purple, Videos orange) and a nearby-devices card with colored device avatars",
+    "History rows are individual white cards with colored file-type icon tiles and green completion checks; Settings matches the reference rows (device, theme toggle with color dots, avatar choice, notifications bell toggle, help)",
+    "Every tile, card, dialog, button and navigation element uses the same reference tokens: white radius-22 cards, soft blue-grey shadows, pastel icon tiles, blue pill buttons and switches",
+    "Default top avatar is now the Parapar boat majhi; Philosopher, Cat and Winter muffler remain in Settings avatar choice",
+    "Photos/Videos tiles open filtered pickers; Folder sends a whole folder on Mac/Windows; theme and notification choices are remembered"
   ],
   "android": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/parapar-v0.4.1-android-universal.apk",
-    "sha256": "2e0add3257ae6f1fa6f13390537f591db92f6a16cde1c594f82bbcd62fdd438d",
-    "versionCode": 3031
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.2/parapar-v0.4.2-android-universal.apk",
+    "sha256": "71c7e032da073b75e8c16767c92fea73af98ccbe43f5d260e774b63ea261b535",
+    "versionCode": 3032
   },
   "macos": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/parapar-v0.4.1-macos.dmg",
-    "sha256": "277e9e010ad986217f37b84b5304addd61b61fcec01acc1c73b6e13bd646cf08",
-    "versionCode": 3031
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.2/parapar-v0.4.2-macos.dmg",
+    "sha256": "d3647c25650fdeb22629ce21fe5c5c8c7aa8ba091be34dd2975369259403bd35",
+    "versionCode": 3032
   },
   "windows": {
-    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.1/Parapar-Setup-v0.4.1.exe",
-    "sha256": "da28de6b6111d64e6043a792eac0caae40cad524d235af12b34201482bfdd71f",
-    "versionCode": 3031
+    "url": "https://raw.githubusercontent.com/I-am-Nibir/parapar-releases/main/releases/v0.4.2/Parapar-Setup-v0.4.2.exe",
+    "sha256": "2504c5d6bbe6a5ea7ab6123d37709b86ffe8b39f3dd356f560e5b4ac313f1212",
+    "versionCode": 3032
   }
 }
